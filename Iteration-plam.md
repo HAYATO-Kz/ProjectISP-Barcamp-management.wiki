@@ -2,17 +2,17 @@
 1st Iteration
   * Date : 14/10/2018 - 20/10/2018
   * Goal : Make user can login with their Github ID or Google ID
-      * Use firebase with Django
       * Connect React with Django
       * Login interface
-      * Start Deploy
+      * Deploy
 
 2nd Iteration
   * Date : 21/10/2018 - 27/10/2018
   * Goal : Make speaker can see all of topic that added and can add new topic
-      * Basic interface
+      * Basic speaker interface
       * Show all topic that added
-      * Add new topic
+      * Speaker can add new topic
+      * Write unit test of speaker
 
 3rd Iteration
   * Date : 28/10/2018 - 3/11/2018
