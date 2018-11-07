@@ -16,7 +16,12 @@
 
 3rd Iteration
   * Date : 8/10/2018 - 13/11/2018
-  * Goal : Make attendee can see all of topic and their description and can vote topic that choose
+  * Goal : Make attendee can see all of topic and description and can vote topic that choose
+      * Basic attendee interface
+      * Show all topic that added
+      * Attendee can vote topic
+      * Write unit test of attendee
+
 
 4th Iteration
   * Date : 14/11/2018 - 19/11/2018
@@ -25,3 +30,5 @@
 5th Iteration
   * Date : 20/11/2018 - 25/11/2018
   * Goal : Make everyone can see time table although they didn’t login
+
+**_if we have time left enough, we will add more feature such as filter_**
