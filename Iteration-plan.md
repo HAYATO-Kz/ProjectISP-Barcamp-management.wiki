@@ -26,6 +26,7 @@
 4th Iteration
   * Date : 14/11/2018 - 19/11/2018
   * Goal : Make organizer can manage room and time for each topic
+      * Organizer can manage room with Django admin site
 
 5th Iteration
   * Date : 20/11/2018 - 25/11/2018
