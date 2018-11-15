@@ -15,7 +15,7 @@
       * Write unit test of speaker
 
 3rd Iteration
-  * Date : 8/10/2018 - 13/11/2018
+  * Date : 8/10/2018 - 16/11/2018
   * Goal : Make attendee can see all of topic and description and can vote topic that choose
       * Basic attendee interface
       * Show all topic that added
@@ -24,7 +24,7 @@
 
 
 4th Iteration
-  * Date : 14/11/2018 - 19/11/2018
+  * Date : 16/11/2018 - 19/11/2018
   * Goal : Make organizer can manage room and time for each topic
       * Organizer can manage room with Django admin site
 
