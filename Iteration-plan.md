@@ -25,7 +25,7 @@
   * Date : 29/11/2018 - 2/12/2018
   * Goal : Make organizer can manage room and time for each topic
       * Organizer can manage room with Django admin site
-      * Write unit test of attendee
+      * Write unit test
 
 
 5th Iteration
