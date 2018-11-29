@@ -23,13 +23,9 @@
 
 4th Iteration
   * Date : 29/11/2018 - 2/12/2018
-  * Goal : Make organizer can manage room and time for each topic
+  * Goal : Make organizer can manage room and time for each topic & Show topic for each room
       * Organizer can manage room with Django admin site
+      * Show topic for eact room
       * Write unit test
-
-
-5th Iteration
-  * Date : 3/12/2018 - 5/11/2018
-  * Goal : Make everyone can see time table although they didn’t login
 
 **_if we have time left enough, we will add more feature such as filter_**
