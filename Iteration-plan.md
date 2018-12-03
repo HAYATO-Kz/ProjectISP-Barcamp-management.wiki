@@ -27,5 +27,10 @@
       * Organizer can manage room with Django admin site
       * Show topic for eact room
       * Write unit test
+5th Iteration
+  * Date : 3/12/2018 - 5/12/2018
+  * Goal : Fix bug and decorate interface 
+      * Fix bug
+      * Decorate interface
 
 **_if we have time left enough, we will add more feature such as filter_**
