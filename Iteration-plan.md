@@ -4,7 +4,6 @@
   * Goal : Make user can login with their Github ID or Google ID
       * Connect React with Django
       * Login interface
-      * Deploy
 
 2nd Iteration
   * Date : 25/10/2018 - 7/11/2018
